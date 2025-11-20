@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar Events Mnanger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <h1>Calendar Events Manager</h1>
+
+     <div class="form-container">
+        <input type="text" id="title" placeholder="Event Title">
+        <input type="date" id="date">
+        <input type="text" id="location" placeholder="Location">
+        <input type="text" id="attendee" placeholder="Add Attendee (optional)">
+        <button id="addBtn">Add Event</button>
+     </div>
+
+
+      <div class="event-container">
+
+       <div class="event-header">
+
+        <h2>Events</h2>
+        
+       </div>
+
+       <div class="search-bar">
+        <button id="next7Btn">Show Next 7 Days</button>
+        <input type="text" id="searchInput" placeholder="Search by title or location">
+        <button id="searchBtn">Search</button>
+       </div>
+
+     
+        
+     
+       <table id="eventsTable">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Date</th>
+                <th>Location</th>
+                <th>Attendees</th>
+                <th>Action</th>
+            </tr>
+
+            <tr>
+                
+            </tr>
+        </thead>
+        <tbody></tbody>
+
+       </table>
+
+        <div class="display-div">
+          <button class="displayBtn" id="displayBtn">Display Events</button>
+          
+
+        </div>
+
+        <button id="mostBtn" style="background-color: aqua;">Show Event With Most Attendees</button>
+     </div>
+     
+       <script src="script.js"></script>
+</body>
+</html>
